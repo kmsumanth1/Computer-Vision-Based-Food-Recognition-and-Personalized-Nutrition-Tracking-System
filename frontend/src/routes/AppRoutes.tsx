@@ -9,6 +9,7 @@ import ProfileSetup from '../pages/ProfileSetup';
 import CalorieCalculation from '../pages/CalorieCalculation';
 import Dashboard from '../pages/Dashboard';
 import Meals from '../pages/Meals';
+import Chat from '../pages/Chat';
 import Profile from '../pages/Profile';
 import NotFound from '../pages/NotFound';
 import { PublicOnly, RequireAuth, RequireProfile } from './guards';
@@ -43,6 +44,7 @@ export default function AppRoutes() {
               }
             />
             <Route path="/meals" element={<Meals />} />
+            <Route path="/chat" element={<Chat />} />
             <Route
               path="/history"
               element={

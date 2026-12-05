@@ -1,8 +1,8 @@
-# 🍱 AI Food Calories Meter
+# 🍱 NutriVision AI
 
 ### Computer Vision-Based Food Recognition and Personalized Nutrition Tracking System
 
-**AI Food Calories Meter** is an AI-powered web application that helps users track their food and nutrition without having to manually enter every meal.
+**NutriVision AI** is an AI-powered web application that helps users track their food and nutrition without having to manually enter every meal.
 
 The main idea behind this project is simple: **take a picture of your food, let AI identify it, and get an estimated calorie and nutrition breakdown.**
 
@@ -446,7 +446,7 @@ The web application can eventually be extended into a mobile application so user
 This project brings together several areas of software development and Artificial Intelligence:
 
 ```text
-                 AI FOOD CALORIES METER
+                 NutriVision AI
                           │
         ┌─────────────────┼─────────────────┐
         │                 │                 │
@@ -480,7 +480,7 @@ This project is intended for educational, research, and demonstration purposes.
 
 We want to make food tracking less complicated.
 
-Instead of manually entering every meal, the long-term vision of **AI Food Calories Meter** is:
+Instead of manually entering every meal, the long-term vision of **NutriVision AI** is:
 
 > **Take a picture. Let AI understand the food. Track your nutrition.**
 

@@ -78,7 +78,7 @@ def request_password_reset(db: Session, email: str) -> None:
     link = f"{settings.frontend_url.rstrip('/')}/reset-password?token={quote(token)}"
     send_email(
         to=user.email,
-        subject="Reset your AI Food Calories Meter password",
+        subject="Reset your NutriVision AI password",
         body=(
             f"Hi {user.name},\n\n"
             f"Use this link to choose a new password. It works for {settings.reset_token_expire_minutes} minutes:\n\n"

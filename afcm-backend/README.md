@@ -1,6 +1,6 @@
-# AI Food Calories Meter: backend
+# NutriVision AI: backend
 
-FastAPI + MySQL API for the AI Food Calories Meter frontend. It handles accounts, profiles and calorie targets, the nutrition
+FastAPI + MySQL API for the NutriVision AI frontend. It handles accounts, profiles and calorie targets, the nutrition
 database, meals, water, history, barcode lookup, and the AI food-recognition endpoint.
 
 The AI model is **not included**. Until you train one, `AI_PROVIDER=stub` returns placeholder answers so the whole app can be

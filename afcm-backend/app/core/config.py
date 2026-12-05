@@ -40,7 +40,7 @@ class Settings(BaseSettings):
     smtp_port: int = 587
     smtp_user: str = ""
     smtp_password: str = ""
-    smtp_from: str = "AI Food Calories Meter <no-reply@localhost>"
+    smtp_from: str = "NutriVision AI <no-reply@localhost>"
     smtp_use_tls: bool = True
 
     # --- AI food recognition ---

@@ -1,0 +1,52 @@
+question,retrieved_ids,relevant_ids,relevant_retrieved,precision_at_5,recall_at_5,reciprocal_rank,latency_seconds
+How many calories are in an apple per 100 grams?,8;135;37;132;94,8,1,0.2,1.0,1.0,0.8094642000005479
+How many calories does a medium banana provide according to the reference portion?,12;13;27;61;48,12,1,0.2,1.0,1.0,0.10631400000056601
+How much protein is present in 100 grams of almonds?,1;114;182;107;143,1,1,0.2,1.0,1.0,0.01645600000028935
+How many calories are in 100 grams of avocado?,10;61;182;129;115,10,1,0.2,1.0,1.0,0.03278930000033142
+What is the calorie content of 100 grams of mango?,96;97;61;183;132,96,1,0.2,1.0,1.0,0.023631500000192318
+How much fibre does guava contain per 100 grams?,74;75;61;162;76,74,1,0.2,1.0,1.0,0.09309719999964727
+How many calories are in 100 grams of watermelon?,183;102;148;93;29,183,1,0.2,1.0,1.0,0.08723740000004909
+What is the protein content of Greek yogurt per 100 grams?,184;102;108;61;117,184,1,0.2,1.0,1.0,0.028148099999270926
+How many calories are in 100 grams of papaya?,127;100;176;61;108,127,1,0.2,1.0,1.0,0.019748999999137595
+How much sugar is present in 100 grams of dates?,55;61;115;38;162,55,1,0.2,1.0,1.0,0.0185948999996981
+Which foods are listed as good Indian protein sources?,186;62;188;7;126,186,1,0.2,1.0,1.0,0.06370829999923444
+What is the suggested daily protein intake per kilogram of body weight for most healthy adults?,187;186;153;78;84,187,1,0.2,1.0,1.0,0.05457970000043133
+How much protein does cooked dal provide per 100 grams?,54;53;180;105;155,53,1,0.2,1.0,0.5,0.016669200000251294
+How much protein is present in paneer per 100 grams?,121;123;122;124;126,122,1,0.2,1.0,0.3333333333333333,0.018207400000392227
+How much protein does boiled egg provide per 100 grams?,57;59;7;58;154,57,1,0.2,1.0,1.0,0.024663199999849894
+How much protein is present in grilled chicken breast per 100 grams?,40;41;73;43;61,40,1,0.2,1.0,1.0,0.09016930000052525
+How much protein does salmon provide per 100 grams?,167;105;62;61;108,167,1,0.2,1.0,1.0,0.015537800000856805
+Which knowledge-base tip explains the role of protein in muscle repair and fullness?,186;187;188;153;192,186,1,0.2,1.0,1.0,0.022117700000308105
+How many carbohydrates are in 100 grams of whole wheat bread?,24;154;64;73;75,24,1,0.2,1.0,1.0,0.022357800000463612
+How many carbohydrates are in 100 grams of cooked white rice?,163;61;126;154;108,163,1,0.2,1.0,1.0,0.08059700000012526
+What is the fat content of cashew nuts per 100 grams?,28;114;78;182;117,28,1,0.2,1.0,1.0,0.021010800000112795
+How much saturated fat is listed for coconut per 100 grams?,48;61;108;110;32,48,1,0.2,1.0,1.0,0.017381799999384384
+How many carbohydrates are in 100 grams of potato?,150;151;61;162;86,150,1,0.2,1.0,1.0,0.027644100000543403
+How much fat is present in 100 grams of peanut butter?,152;134;133;114;154,152,1,0.2,1.0,1.0,0.023717999999462336
+What are the carbohydrate and fat values for oatmeal per 100 grams?,116;154;117;93;61,116,1,0.2,1.0,1.0,0.09408199999961653
+How much fibre does an apple contain per 100 grams?,8;37;135;154;120,8,1,0.2,1.0,1.0,0.01590440000018134
+Which tip explains how fibre supports digestion and fullness?,188;186;193;46;80,188,1,0.2,1.0,1.0,0.019906499999706284
+How much fibre is present in 100 grams of almonds?,1;114;107;9;182,1,1,0.2,1.0,1.0,0.02018469999984518
+How much fibre does pear contain per 100 grams?,135;27;145;156;95,135,1,0.2,1.0,1.0,0.08582139999998617
+Which food entry gives the fibre content of whole wheat bread?,24;188;154;54;64,24,1,0.2,1.0,1.0,0.057570200000554905
+What is the fibre content of green beans per 100 grams?,14;61;51;23;115,14,1,0.2,1.0,1.0,0.015846000000237837
+Compare the calories in an apple and a banana per 100 grams.,8;12;13;37;96,12;8,2,0.4,1.0,1.0,0.09976029999961611
+Which has more protein per 100 grams: almonds or cashews?,28;1;114;107;94,1;28,2,0.4,1.0,1.0,0.0198182000003726
+Compare the calorie values of dal and paneer per 100 grams.,121;123;54;53;122,122;53,2,0.4,1.0,0.25,0.17256470000029367
+Compare the protein content of Greek yogurt and paneer.,121;122;123;184;186,122;184,2,0.4,1.0,0.5,0.016413700000157405
+Which contains more fibre per 100 grams: guava or apple?,74;8;37;95;97,74;8,2,0.4,1.0,1.0,0.019601899999543093
+Compare the calories in chapati and cooked white rice per 100 grams.,163;36;128;34;85,163;36,2,0.4,1.0,1.0,0.018597999999656167
+What calorie deficit is suggested for gradual weight loss?,189;187;190;193;55,189,1,0.2,1.0,1.0,0.07405469999957859
+Which tip recommends portion awareness for fried foods and sweets?,190;192;193;58;188,190,1,0.2,1.0,1.0,0.0398033999999825
+Which drinks are described as adding almost no calories?,191;190;92;95;89,191,1,0.2,1.0,1.0,0.015331399999922724
+What is the balanced plate recommendation in the nutrition tips?,192;187;137;188;186,192,1,0.2,1.0,1.0,0.09395719999974972
+Which tip recommends eating slowly and not skipping meals?,193;188;190;192;186,193,1,0.2,1.0,1.0,0.01524500000050466
+What does the knowledge base say about sugary drinks and calories per glass?,191;103;34;15;30,191,1,0.2,1.0,1.0,0.06336120000014489
+Which foods are identified as calorie-dense examples of fried foods and sweets?,190;58;34;1;177,190,1,0.2,1.0,1.0,0.01836630000070727
+"What are the recommended proportions of vegetables, protein, and grains in a balanced plate?",192;31;187;43;137,192,1,0.2,1.0,1.0,0.022411099999771977
+Which tip gives a general protein intake guideline for healthy adults?,187;186;188;153;193,187,1,0.2,1.0,1.0,0.018530899999859685
+"Which tip describes fibre-rich food groups such as fruits, vegetables, whole grains, and pulses?",188;95;27;154;186,188,1,0.2,1.0,1.0,0.05556929999966087
+How many calories are in 100 grams of idli?,81;177;80;83;126,81,1,0.2,1.0,1.0,0.04520020000018121
+What is the calorie content of 100 grams of masala dosa?,99;113;170;100;161,99,1,0.2,1.0,1.0,0.022784300000239455
+How much protein is present in 100 grams of rajma chawal?,157;128;126;35;172,157,1,0.2,1.0,1.0,0.01829029999953491
+How many calories are in 100 grams of samosa?,168;61;106;117;108,168,1,0.2,1.0,1.0,0.020912500000122236

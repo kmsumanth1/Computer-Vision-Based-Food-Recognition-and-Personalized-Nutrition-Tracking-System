@@ -34,9 +34,7 @@ export default function Logo({ className, showText = true, tone = 'light' }: { c
       <LogoMark />
       {showText && (
         <span className={cn('font-display text-[17px] font-semibold leading-[1.1]', tone === 'dark' ? 'text-white' : 'text-ink')}>
-          AI Food
-          <br />
-          Calories Meter
+          <span>NutriVision AI</span>
         </span>
       )}
     </div>

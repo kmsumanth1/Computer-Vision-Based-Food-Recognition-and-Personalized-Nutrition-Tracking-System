@@ -1,0 +1,3 @@
+question,expected_answer,actual_answer,correct
+Calories in apple,52 kcal,52 kcal,true
+Calories in banana,89 kcal,89 kcal,true

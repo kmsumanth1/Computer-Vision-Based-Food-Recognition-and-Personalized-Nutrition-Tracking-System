@@ -1,0 +1,4 @@
+relevant_chunk_ids,retrieved_chunk_ids
+food_01;food_02,food_01;food_02;food_03
+food_04,food_05;food_04;food_06
+food_07;food_08,food_08;food_07;food_09

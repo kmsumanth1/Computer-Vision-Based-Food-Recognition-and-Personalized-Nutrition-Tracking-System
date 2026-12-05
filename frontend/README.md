@@ -1,4 +1,4 @@
-# AI Food Calories Meter (frontend)
+# NutriVision AI (frontend)
 
 React + TypeScript + Vite + Tailwind CSS. Frontend only, built to connect to a FastAPI backend.
 

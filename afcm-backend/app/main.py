@@ -7,7 +7,7 @@ from fastapi.responses import JSONResponse
 
 from app.core.config import get_settings
 from app.core.errors import install_error_handlers
-from app.routers import auth, dashboard, food, health, meals, profile, water
+from app.routers import auth, chat, dashboard, food, health, meals, profile, water
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("afcm")
@@ -52,7 +52,7 @@ def create_app() -> FastAPI:
     is_prod = settings.app_env == "production"
 
     app = FastAPI(
-        title="AI Food Calories Meter API",
+        title="NutriVision AI API",
         version="1.0.0",
         lifespan=lifespan,
         docs_url=None if is_prod else "/docs",
@@ -69,12 +69,15 @@ def create_app() -> FastAPI:
         allow_credentials=False,  # the frontend sends a bearer token, not cookies
     )
     install_error_handlers(app)
-    for module in (health, auth, profile, dashboard, food, meals, water):
+    for module in (auth, chat, dashboard, food, health, meals, profile, water):
         app.include_router(module.router)
+
     return app
 
 
 app = create_app()
+
+
 @app.get("/ping")
 async def ping():
     return {"status": "ok"}
